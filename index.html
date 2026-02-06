@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Surprise 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="page1" class="screen" style="background-image: url('images/bg1.jpg');" data-fallback="https://source.unsplash.com/photos/yhWkR8yF0tk/1600x900">
+  <div class="content-wrapper">
+    <div class="text-fancy">I made something for you 💫</div>
+    <button class="btn" onclick="goToPage(2)">Start the Magic</button>
+  </div>
+</div>
+
+<div id="page2" class="screen hidden" style="background-image: url('images/bg2.jpg');" data-fallback="https://source.unsplash.com/photos/AsahNlC0VhQ/1600x900">
+  <div class="content-wrapper">
+    <div class="text-fancy" style="font-size:45px;">This heart beats for...</div>
+    <div class="heart-large" id="heartBtn">❤️</div>
+    <br>
+    <button class="btn hidden" id="nextBtn" onclick="goToPage(3)">Continue</button>
+  </div>
+</div>
+
+<div id="page3" class="screen hidden" style="background-image: url('images/bg3.jpg');" data-fallback="https://source.unsplash.com/photos/fDghTk7Typw/1600x900">
+  <div class="content-wrapper">
+    <div class="name-normal">Michael Charles 💌</div>
+      <div class="text-fancy">Will you be my Valentine? 💌</div>
+    <button class="btn" id="yesBtn">YES, ALWAYS 💘</button>
+  </div>
+</div>
+
+<div id="confetti-container"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
